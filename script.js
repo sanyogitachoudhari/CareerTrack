@@ -559,6 +559,8 @@ let scholarships = JSON.parse(
 ) || [];
 
 const scholarshipForm = document.getElementById("scholarship-form");
+let editingScholarshipId = null;
+
 
 function displayScholarships() {
     document.getElementById("total-scholarships").textContent = scholarships.length;
